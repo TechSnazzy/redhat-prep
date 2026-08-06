@@ -59,10 +59,10 @@ export default function Dashboard() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl px-8 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-8 sm:px-8 sm:py-10">
       <div className="mb-10 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-extrabold text-slate-800 dark:text-slate-100">👋 RHCSA / RHCE Prep</h1>
+          <h1 className="text-2xl font-extrabold text-slate-800 dark:text-slate-100 sm:text-3xl">👋 RHCSA / RHCE Prep</h1>
           <p className="mt-1 text-slate-500 dark:text-slate-400">Let's get you certified.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">

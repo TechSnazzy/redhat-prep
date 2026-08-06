@@ -51,7 +51,7 @@ export default function SimTerminal({ simDrill, onComplete }) {
 
         {history.map((h, i) => (
           <div key={i} className="mb-2">
-            <div className="text-emerald-400">
+            <div className="break-words text-emerald-400">
               <span className="text-slate-600">$ </span>
               {h.input}
             </div>

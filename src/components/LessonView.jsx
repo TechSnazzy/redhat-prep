@@ -47,12 +47,12 @@ export default function LessonView({ lessonId, onGoToLesson, onGoToDashboard }) 
     currentStep === 0 || currentStep === 1 || (currentStep === 2 && drillDone) || (currentStep === 3 && labDone)
 
   return (
-    <div className="mx-auto max-w-3xl px-8 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-8 sm:px-8 sm:py-10">
       <p className="mb-1 text-sm font-bold uppercase tracking-wide text-violet-400 dark:text-violet-500">
         {track.title} · {category.title}
       </p>
-      <div className="mb-6 flex items-center gap-3">
-        <h1 className="text-3xl font-extrabold text-slate-800 dark:text-slate-100">{lesson.title}</h1>
+      <div className="mb-6 flex flex-wrap items-center gap-3">
+        <h1 className="text-2xl font-extrabold text-slate-800 dark:text-slate-100 sm:text-3xl">{lesson.title}</h1>
         {complete && (
           <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-600 dark:bg-emerald-900/50 dark:text-emerald-300">
             Done ✓
